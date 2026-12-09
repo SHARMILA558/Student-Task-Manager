@@ -26,7 +26,7 @@ It also provides a dashboard that dynamically displays the total number of tasks
 
 ## 📸 Application Preview
 
-![TaskFlow Dashboard](taskflow-preview.png.png)
+![TaskFlow Dashboard](taskflow-preview.png)
 
 ## 🛠️ Technologies Used
 
