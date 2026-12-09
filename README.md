@@ -1,18 +1,18 @@
 # 🚀 TaskFlow – Student Task Manager Web Application
 
-A simple, responsive, and user-friendly web application designed to help students organize their daily tasks, track progress, and stay productive.
+A simple, responsive, and user-friendly web application designed to help students organize their daily tasks, track their progress, and stay productive.
 
 ## 🌐 Live Demo
 
-**[Click Here to View TaskFlow](https://SHARMILA558.github.io/Student-Task-Manager/)**
+👉 **[Click Here to Use TaskFlow](https://sharmila558.github.io/Student-Task-Manager/)**
 
 ## 📌 About the Project
 
 TaskFlow is a Student Task Manager Web Application developed using HTML, CSS, and JavaScript.
 
-It allows students to manage their daily activities by adding new tasks, marking tasks as completed, undoing completed tasks, and deleting tasks.
+The application helps students manage their daily activities by allowing them to add new tasks, mark tasks as completed, undo completed tasks, and delete unwanted tasks.
 
-The dashboard dynamically displays the total number of tasks, completed tasks, and pending tasks.
+It also provides a dashboard that dynamically displays the total number of tasks, completed tasks, and pending tasks.
 
 ## ✨ Features
 
@@ -21,11 +21,12 @@ The dashboard dynamically displays the total number of tasks, completed tasks, a
 - ↩️ **Undo Tasks:** Move completed tasks back to pending.
 - 🗑️ **Delete Tasks:** Remove unwanted tasks.
 - 📊 **Task Dashboard:** View total, completed, and pending task counts.
-- 📱 **Responsive Design:** Works on desktop and mobile screens.
-- 🎨 **User-Friendly Interface:** Simple and clean dashboard design.
+- 📱 **Responsive Design:** Supports desktop and mobile screens.
+- 🎨 **User-Friendly Interface:** Clean and simple dashboard design.
+
 ## 📸 Application Preview
 
-![TaskFlow Dashboard](taskflow-preview.png)
+![TaskFlow Dashboard](taskflow-preview.png.png)
 
 ## 🛠️ Technologies Used
 
@@ -33,54 +34,67 @@ The dashboard dynamically displays the total number of tasks, completed tasks, a
 |---|---|
 | HTML5 | Structure of the application |
 | CSS3 | Styling and responsive design |
-| JavaScript | Functionality and task management |
+| JavaScript | Application functionality and task management |
 
 ## 📂 Project Structure
 
 ```text
 Student-Task-Manager/
 │
-├── index.html       # Web application structure
-├── style.css        # Styling and responsive design
-├── script.js        # Task management functionality
-└── README.md        # Project documentation
+├── index.html
+├── style.css
+├── script.js
+├── taskflow-preview.png.png
+└── README.md
 ```
 
-## ⚙️ How to Run the Project Locally
+## ⚙️ How to Run Locally
 
-**Step 1:** Clone the repository.
+Follow these steps to run the project on your computer.
+
+**Step 1: Clone the repository**
 
 ```bash
 git clone https://github.com/SHARMILA558/Student-Task-Manager.git
 ```
 
-**Step 2:** Open the project folder in Visual Studio Code.
+**Step 2: Open the project folder**
 
-**Step 3:** Open `index.html`.
+```bash
+cd Student-Task-Manager
+```
 
-**Step 4:** Run the application using Live Server.
+**Step 3:** Open the folder in Visual Studio Code.
 
-## 💡 Key Concepts Implemented
+**Step 4:** Open `index.html`.
+
+**Step 5:** Right-click and select **Open with Live Server**.
+
+The application will open in your browser.
+
+## 💡 Concepts Implemented
 
 - JavaScript Variables and Functions
 - Arrays and Objects
-- Array Methods (`push()`, `map()`, `filter()`)
+- Array Methods (push, map, filter)
 - DOM Manipulation
 - Event Listeners
 - Conditional Statements
 - Dynamic HTML Elements
 - CSS Grid and Flexbox
-- Media Queries
+- Responsive Design using Media Queries
 
 ## 📌 Data Storage
 
-The application currently stores tasks in a JavaScript array during the active browser session. Tasks are not permanently saved, so refreshing the page resets the task list.
+The application currently stores tasks in a JavaScript array during the active browser session.
+
+Tasks are not permanently saved. Refreshing the browser resets the task list.
 
 ## 🚀 Deployment
 
-The application is deployed using **GitHub Pages**.
+This project is deployed using **GitHub Pages**.
 
-**Live Website:** https://SHARMILA558.github.io/Student-Task-Manager/
+🌐 **Live Website:** https://sharmila558.github.io/Student-Task-Manager/
 
 ## 👩‍💻 Author
 
@@ -90,6 +104,6 @@ The application is deployed using **GitHub Pages**.
 
 ---
 
-⭐ If you find this project useful, feel free to star the repository!
+⭐ If you find this project useful, consider giving the repository a star!
 
-**Thank you for visiting TaskFlow!** 💜
+**Thank you for visiting TaskFlow! 💜**
