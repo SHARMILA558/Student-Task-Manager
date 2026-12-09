@@ -1,75 +1,95 @@
-# Student Task Manager Web Application
+# 🚀 TaskFlow – Student Task Manager Web Application
 
-A simple and responsive web application designed to help students organize, manage, and track their daily tasks efficiently.
+A simple, responsive, and user-friendly web application designed to help students organize their daily tasks, track progress, and stay productive.
 
-## 🚀 Live Demo
+## 🌐 Live Demo
 
-[Click here to use Student Task Manager](https://SHARMILA558.github.io/Student-Task-Manager/)
+**[Click Here to View TaskFlow](https://SHARMILA558.github.io/Student-Task-Manager/)**
 
-## 📌 Project Overview
+## 📌 About the Project
 
-Student Task Manager is a web-based application that allows students to add, complete, undo, and delete their daily tasks. It also provides a dashboard to track task progress through total, completed, and pending task counts.
+TaskFlow is a Student Task Manager Web Application developed using HTML, CSS, and JavaScript.
+
+It allows students to manage their daily activities by adding new tasks, marking tasks as completed, undoing completed tasks, and deleting tasks.
+
+The dashboard dynamically displays the total number of tasks, completed tasks, and pending tasks.
 
 ## ✨ Features
 
-- Add new tasks.
-- Mark tasks as completed.
-- Undo completed tasks.
-- Delete tasks.
-- View total tasks.
-- Track completed and pending tasks.
-- Responsive user interface.
-- Simple and user-friendly design.
+- ➕ **Add Tasks:** Add new tasks easily.
+- ✅ **Complete Tasks:** Mark tasks as completed.
+- ↩️ **Undo Tasks:** Move completed tasks back to pending.
+- 🗑️ **Delete Tasks:** Remove unwanted tasks.
+- 📊 **Task Dashboard:** View total, completed, and pending task counts.
+- 📱 **Responsive Design:** Works on desktop and mobile screens.
+- 🎨 **User-Friendly Interface:** Simple and clean dashboard design.
+## 📸 Application Preview
+
+![TaskFlow Dashboard](taskflow-preview.png)
 
 ## 🛠️ Technologies Used
 
-- HTML5 – Structure of the application.
-- CSS3 – Styling and responsive design.
-- JavaScript – Application functionality and DOM manipulation.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Structure of the application |
+| CSS3 | Styling and responsive design |
+| JavaScript | Functionality and task management |
 
 ## 📂 Project Structure
 
 ```text
 Student-Task-Manager/
 │
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+├── index.html       # Web application structure
+├── style.css        # Styling and responsive design
+├── script.js        # Task management functionality
+└── README.md        # Project documentation
 ```
 
-## 💻 How to Run Locally
+## ⚙️ How to Run the Project Locally
 
-1. Clone the repository:
+**Step 1:** Clone the repository.
 
 ```bash
 git clone https://github.com/SHARMILA558/Student-Task-Manager.git
 ```
 
-2. Open the project folder in VS Code.
-3. Open `index.html`.
-4. Run using Live Server.
+**Step 2:** Open the project folder in Visual Studio Code.
 
-## 📸 Application Preview
+**Step 3:** Open `index.html`.
 
-The application includes:
-- Dashboard with task statistics.
-- Task input section.
-- Task list with Complete, Undo, and Delete options.
+**Step 4:** Run the application using Live Server.
 
-## 🌐 Deployment
+## 💡 Key Concepts Implemented
 
-This project is deployed using GitHub Pages.
+- JavaScript Variables and Functions
+- Arrays and Objects
+- Array Methods (`push()`, `map()`, `filter()`)
+- DOM Manipulation
+- Event Listeners
+- Conditional Statements
+- Dynamic HTML Elements
+- CSS Grid and Flexbox
+- Media Queries
 
-**Live URL:** https://SHARMILA558.github.io/Student-Task-Manager/
+## 📌 Data Storage
+
+The application currently stores tasks in a JavaScript array during the active browser session. Tasks are not permanently saved, so refreshing the page resets the task list.
+
+## 🚀 Deployment
+
+The application is deployed using **GitHub Pages**.
+
+**Live Website:** https://SHARMILA558.github.io/Student-Task-Manager/
 
 ## 👩‍💻 Author
 
 **Sharmila Shaik**
 
 - GitHub: [SHARMILA558](https://github.com/SHARMILA558)
-- LinkedIn: [Sharmila Shaik](https://linkedin.com/in/shaik-sharmila-677a762b9/)
 
 ---
 
-⭐ If you like this project, consider giving it a star!
+⭐ If you find this project useful, feel free to star the repository!
+
+**Thank you for visiting TaskFlow!** 💜
