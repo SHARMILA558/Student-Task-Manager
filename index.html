@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Student Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h2>TaskFlow</h2>
+        <span>Student Dashboard</span>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <header>
+            <h1>Welcome Back! 👋</h1>
+            <p>Organize your tasks and stay productive.</p>
+        </header>
+
+        <!-- Dashboard Cards -->
+        <section class="dashboard">
+
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+        </section>
+
+        <!-- Add Task Section -->
+        <section class="task-section">
+
+            <h2>My Tasks</h2>
+
+            <div class="input-section">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                >
+
+                <button onclick="addTask()">+ Add Task</button>
+            </div>
+
+            <!-- Task List -->
+            <div id="taskList" class="task-list">
+                <p class="empty-message">No tasks yet. Add your first task!</p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 TaskFlow. Stay Focused, Stay Productive!</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
